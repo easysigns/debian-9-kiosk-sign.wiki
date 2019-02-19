@@ -61,6 +61,6 @@ https://github.com/easysigns/debian-9-kiosk-sign
 Use our configuration script to easily configure an open source locked-down debian 9 kiosk or digital sign single full screen browser application from minimal iso with chrome (else chromium), screen rotation, unattended updates, sshd and fail2ban
 
 
-# Does this work with raspberry pi?
-Yes follow the instructions for Raspberry Pi
+# Does this work with Raspberry Pi 3?
+Yes follow the instructions for Raspberry Pi 3
 
