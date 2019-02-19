@@ -24,18 +24,6 @@ Put the Browser Url into your sign
 
 Log in anytime and update the content url to update the sign
 
-
-
-
-# Do you need help?
-
-We offer a wide array of services to assist you. 
-
-Please contact us today info@easysigns.online
-
-
-
-
 # Getting started...
 
 Create your sign or kiosk as a web page using html, css and javascript
@@ -60,7 +48,11 @@ You can update content url anytime to change all signs using this channel.
 
 Use easysigns.online to easily remotely control any browser
 
+# Do you need help?
 
+We offer a wide array of services to assist you. 
+
+Please contact us today info@easysigns.online
 
 # Easily install Chrome on your hardware...
 
