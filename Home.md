@@ -46,7 +46,7 @@ Put this Browser Url into the your signs or kiosks to see your content
 
 You can update content url anytime to change all signs using this channel.
 
-Use easysigns.online to easily remotely control any browser
+Use easysigns.online to remotely control what's showing in any browser
 
 # Do you need help?
 
