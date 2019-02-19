@@ -1,5 +1,4 @@
 # Why Easy Signs Online?
-
 Simple.  
 
 Reliable. 
@@ -32,7 +31,7 @@ Log in anytime and update the content url to update the sign
 
 We offer a wide array of services to assist you. 
 
-Please contact us today 617-201-4729
+Please contact us today info@easysigns.online
 
 
 
