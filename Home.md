@@ -71,7 +71,7 @@ Use our configuration script to easily configure an open source locked-down debi
 
 
 
-What kind of computers should I buy? Should I use a raspberry pi?
+# What kind of computers should I buy? Should I use a raspberry pi?
 
 Buy hardware that supports the level of multimedia you want to display.
 
