@@ -52,7 +52,7 @@ Use easysigns.online to remotely control what's showing in any browser
 
 We offer a wide array of services to assist you. 
 
-Please contact us today info@easysigns.online
+We are located in Cambridge Massachusetts. Please contact us today info@easysigns.online
 
 # Easily install Chrome on your hardware...
 
