@@ -41,7 +41,7 @@ Paste your content url
 
 Click channel edit, copy channel Browser Url https://easysigns.online/v/0123456789876543210
 
-Put this Browser Url into the your signs or kiosks to see your content
+Put this Browser Url into your sign or kiosk to see your content
 
 You can update content url anytime to change all signs viewing this channel.
 
