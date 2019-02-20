@@ -15,7 +15,6 @@ Content isn't stuck in proprietary platforms.
 
 Signs are deployed web pages built in html, css and javascript
 
-
 # How does it work?
 
 Create your Channels
