@@ -44,7 +44,7 @@ Click channel edit, copy channel Browser Url https://easysigns.online/v/01234567
 
 Put this Browser Url into the your signs or kiosks to see your content
 
-You can update content url anytime to change all signs using this channel.
+You can update content url anytime to change all signs viewing this channel.
 
 Use easysigns.online to remotely control what's showing in any browser
 
